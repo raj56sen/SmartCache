@@ -102,7 +102,3 @@ The current starter records actual token counts when returned by the Gemini SDK.
 4. Add Redis as a shared cache for multiple app workers.
 5. Add authentication and request-level rate limiting.
 6. Add automated TTL cleanup and cache compaction.
-
-## Resume bullet (use only after validating your own results)
-
-Built a Python-based semantic caching layer for LLM applications using Sentence Transformers and FAISS, with Gemini fallback on cache misses; instrumented cache hit rate, response latency, token usage, and estimated generation-cost savings.
